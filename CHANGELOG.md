@@ -8,6 +8,19 @@ Pre-1.0.0 alpha releases follow [PEP 440](https://peps.python.org/pep-0440/).
 
 ## [Unreleased]
 
+## [0.2.1] — 2026-12-01
+
+**Compatibility patch release.** Widens the `operon-ai` dependency upper bound to
+support `operon-ai` v0.40+ (five-layer simplified API with full backward compatibility
+on submodule imports and certificate theorem registry contracts).
+
+### Changed
+
+- Widened runtime dependency pin from `operon-ai>=0.36.1,<0.40` to
+  `operon-ai>=0.36.1,<0.50` in `pyproject.toml` and `README.md`.
+- Re-verified full test suite (including `tests/test_a2a_round_trip.py` and offline
+  certificate replay equivalence) against `operon-ai==0.40.0`.
+
 ## [0.2.0] — 2026-06-18
 
 **Feature release.** Adds a `create_agent` adapter so the stagnation gate works

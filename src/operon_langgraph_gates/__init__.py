@@ -30,7 +30,7 @@ if TYPE_CHECKING:
     # without listing it in ``__all__`` (see note below).
     from .middleware import StagnationMiddleware as StagnationMiddleware
 
-__version__ = "0.2.0"
+__version__ = "0.2.1"
 
 # ``StagnationMiddleware`` is intentionally *not* in ``__all__``: it requires the
 # optional ``langchain`` extra, so listing it would make ``from … import *`` fail
